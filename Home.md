@@ -21,4 +21,5 @@ The proposed solution is a rule-based AI that has integrated some deep learning 
 The software architecture design diagram is shown in Figure 1. As the block diagram shows, we
 will implement the Sharpy-sc2 Framework, Scouting Manager, Build Order Manager, and Unit
 Control Manager subsystem
+
 ![BlockDiagram](https://github.com/e35zhang/FYDP-SC2-AI/blob/main/BlockDiagramWhiteBackground.png)
